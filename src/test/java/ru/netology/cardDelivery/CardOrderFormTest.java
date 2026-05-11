@@ -1,7 +1,10 @@
+package ru.netology.cardDelivery;
+
 import com.codeborne.selenide.Condition;
 import com.github.javafaker.Faker;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.Keys;
+import ru.netology.data.DataGenerator;
 
 import java.time.Duration;
 import java.util.Locale;

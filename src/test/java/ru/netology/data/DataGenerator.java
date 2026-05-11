@@ -1,3 +1,5 @@
+package ru.netology.data;
+
 import com.github.javafaker.Faker;
 
 import java.time.LocalDate;
