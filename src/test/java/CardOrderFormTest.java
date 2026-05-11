@@ -12,7 +12,7 @@ import static com.codeborne.selenide.Selenide.open;
 public class CardOrderFormTest {
 
     @Test
-    public void shouldDisplayAlertAboutRescheduling() {
+    public void shouldDisplayAlertAboutReschedulingAndChangeDate() {
         open("http://localhost:9999/");
 
         Faker faker = new Faker(new Locale("ru"));
