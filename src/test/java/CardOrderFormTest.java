@@ -37,8 +37,10 @@ public class CardOrderFormTest {
                 .press(Keys.chord(Keys.SHIFT, Keys.HOME), Keys.BACK_SPACE)
                 .setValue(data1);
         $(".button").click();
-        $("[data-test-id='replan-notification']")
+        $("[data-test-id='replan-notification']").should(Condition.visible);
+        $("[data-test-id='replan-notification'] .button").click();
+        $("[data-test-id='success-notification']")
                 .should(Condition.visible)
-                .shouldHave(Condition.text("У вас уже запланирована встреча на другую дату. Перепланировать?"));
+                .shouldHave(Condition.text("Встреча успешно запланирована на " + data1));
     }
 }
