@@ -10,7 +10,7 @@ public class DataGenerator {
 
     }
 
-    public static String generateData(int days, String pattern) {
+    public static String generateDate(int days, String pattern) {
         return LocalDate.now().plusDays(days).format(DateTimeFormatter.ofPattern(pattern));
     }
 
@@ -25,4 +25,5 @@ public class DataGenerator {
     public static String generatePhone(Faker faker) {
         return faker.phoneNumber().cellPhone();
     }
+
 }
